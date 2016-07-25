@@ -12,6 +12,7 @@ CairoSharp provides a powerful C# API for 2D vector drawing. It is powered by th
 
 # API Documentation
 The API documentation is being parpared. You can refer to the following documentations for now.
+
 1. [offical manual of the old Mono.Cairo](http://www.mono-project.com/docs/tools+libraries/libraries/Mono.Cairo/)
 2. [classes documentation of the old Mono.Cairo](http://docs.go-mono.com/?link=N%3aCairo)
-2. [offical manual of cairo](https://www.cairographics.org/manual/).
+3. [offical manual of cairo](https://www.cairographics.org/manual/).
