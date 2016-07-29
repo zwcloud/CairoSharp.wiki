@@ -16,3 +16,9 @@ The API documentation is being parpared. You can refer to the following document
 1. [offical manual of the old Mono.Cairo](http://www.mono-project.com/docs/tools+libraries/libraries/Mono.Cairo/)
 2. [classes documentation of the old Mono.Cairo](http://docs.go-mono.com/?link=N%3aCairo)
 3. [offical manual of cairo](https://www.cairographics.org/manual/).
+
+# Tourial
+
+1. https://www.cairographics.org/tutorial/
+2. http://www.mono-project.com/docs/tools+libraries/libraries/Mono.Cairo/tutorial/
+3. http://zetcode.com/gfx/cairo/
